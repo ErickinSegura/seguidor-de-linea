@@ -20,16 +20,14 @@ Programa en Python con el que un dron DJI Tello sigue una pista por su cuenta, u
 
 ## <img src=".github/readme/icono-dron.svg" alt="" width="30" align="top"> Qué es
 
-Lo programamos para la categoría de seguidor de línea con drones del **Mechatronics Grand Prix**. El dron despega, baja cerca del piso y recorre la pista sin que nadie lo controle.
+Lo programamos para la categoría de seguidor de línea con drones del **Mechatronics Grand Prix** (MGP), un torneo de drones y robótica que organiza el Tecnológico de Monterrey en distintos campus. El dron despega, baja cerca del piso y recorre la pista sin que nadie lo controle.
 
-| Edición | Resultado |
-|---|---|
-| Febrero-junio 2023 | 🥈 2.º lugar |
-| Agosto-diciembre 2023 | 🥉 3.er lugar |
+Competimos en dos ediciones y subimos al podio en ambas:
 
-| Los resultados en el pizarrón | Con las medallas | En el podio |
+| 🥉 3.er lugar | 🥈 2.º lugar | El pizarrón de Toluca |
 |:---:|:---:|:---:|
-| <img src=".github/readme/pizarron.jpg" alt="El equipo junto al pizarrón de la pista de drones autónomos, donde Drone4All de San Luis Potosí aparece en segundo lugar"> | <img src=".github/readme/equipo.jpg" alt="El equipo del campus San Luis Potosí con sus medallas"> | <img src=".github/readme/podio.jpg" alt="El equipo con playeras de Borregos y sus medallas"> |
+| <img src=".github/readme/podio.jpg" alt="El equipo con playeras de Borregos y sus medallas en el campus San Luis Potosí"> | <img src=".github/readme/equipo.jpg" alt="El equipo de San Luis Potosí con sus medallas en el campus Toluca"> | <img src=".github/readme/pizarron.jpg" alt="El equipo junto al pizarrón de resultados, donde Drone4All de San Luis Potosí aparece en segundo lugar"> |
+| Campus San Luis Potosí<br>Febrero-junio 2023 | Campus Toluca<br>Agosto-diciembre 2023 | Resultados de la pista<br>de drones autónomos |
 
 <a name="como-funciona"></a>
 
@@ -74,7 +72,7 @@ Ayuda tener buena luz y un piso que no refleje. Para ajustar el vuelo, cambia `f
 
 ## <img src=".github/readme/icono-equipo.svg" alt="" width="30" align="top"> Equipo
 
-[Erick Segura Sánchez](https://github.com/ErickinSegura), [Abdiel Vicencio Antonio](https://github.com/Pezcadoo31) y [Andrés Daniel Barker Narváez](https://github.com/ADBarNar).
+[Erick Segura Sánchez](https://github.com/ErickinSegura), [Abdiel Vicencio Antonio](https://github.com/Pezcadoo31), [Andrés Daniel Barker Narváez](https://github.com/ADBarNar) y [Sergio Aarón Hernández Orta](https://github.com/DarkFireM9).
 
 <p>
 <picture>
