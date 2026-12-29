@@ -1,32 +1,78 @@
-# Seguidor de línea 🚁
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/readme/portada-oscuro.svg">
+  <img src=".github/readme/portada-claro.svg" alt="Seguidor de línea" width="100%">
+</picture>
+</p>
 
-[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![DJI Tello API](https://img.shields.io/badge/DJI_Tello_API-000000?style=for-the-badge&logo=dji&logoColor=white)](https://www.ryzerobotics.com/tello)
+Programa en Python con el que un dron DJI Tello sigue una pista por su cuenta, usando solo su cámara.
 
-Programa desarrollado para el **Mechatronics Grand Prix** en las ediciones FJ2023 y AD2023, en la categoría de seguidor de línea con drones DJI Tello. Este proyecto obtuvo el **2do y 3er lugar** respectivamente.
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset=".github/readme/tecnologias-movil.svg">
+  <img src=".github/readme/tecnologias.svg" alt="Python, OpenCV, NumPy, DJI Tello">
+</picture>
+</p>
 
-## 🚀 Instrucciones
+[Cómo funciona](#como-funciona) · [Cómo volarlo](#como-volarlo)
 
-1. **Clona el repositorio**:
-   ```bash
-   git clone https://github.com/ErickinSegura/seguidor-de-linea.git
-   cd seguidor-de-linea
-   ```
+## <img src=".github/readme/icono-dron.svg" alt="" width="30" align="top"> Qué es
 
-2. **Calibración de colores**:
-   - Abre el programa `colorpicker.py` para obtener los valores de calibración de los colores de la pista.
-   - Copia los valores calibrados y pégalos en el archivo `seguidor.py`, en la variable `hsvVals` (línea 9).
+Lo programamos para la categoría de seguidor de línea con drones del **Mechatronics Grand Prix**. El dron despega, baja cerca del piso y recorre la pista sin que nadie lo controle.
 
-3. **Ejecuta el seguidor de línea**:
-   - Una vez calibrado, ejecuta el programa `seguidor.py` para iniciar el seguimiento de la línea con el drone Tello.
+| Edición | Resultado |
+|---|---|
+| Febrero-junio 2023 | 🥈 2.º lugar |
+| Agosto-diciembre 2023 | 🥉 3.er lugar |
 
-## 👥 Autores
-- [Erick Segura Sánchez](https://github.com/ErickinSegura)
-- [Abdiel Vicencio Antonio](https://github.com/Pezcadoo31)
-- [Andrés Daniel Barker Narváez](https://github.com/ADBarNar)
+<a name="como-funciona"></a>
 
----
+## <img src=".github/readme/icono-camara.svg" alt="" width="30" align="top"> Cómo funciona
 
-### 📝 Notas adicionales
-- Asegúrate de tener una buena iluminación en el área de trabajo para una calibración precisa, además que el piso no sea tan reflectante.
-- Mantén el drone cargado y verifica que la cámara esté funcionando correctamente antes de ejecutar el programa.
+Con cada imagen de la cámara, el programa:
+
+1. **Separa la línea del piso** por su color, con los valores HSV de la calibración.
+2. **Busca su centro** y mueve el dron de lado para quedar encima.
+3. **Divide la imagen en tres sensores** y mira en cuáles aparece la línea para decidir el giro.
+
+| Sensores | Giro |
+|:---:|---|
+| <img src=".github/readme/icono-sensor-100.svg" alt="100" width="56"> | Fuerte a la izquierda |
+| <img src=".github/readme/icono-sensor-110.svg" alt="110" width="56"> | Suave a la izquierda |
+| <img src=".github/readme/icono-sensor-010.svg" alt="010" width="56"> | Sigue derecho |
+| <img src=".github/readme/icono-sensor-011.svg" alt="011" width="56"> | Suave a la derecha |
+| <img src=".github/readme/icono-sensor-001.svg" alt="001" width="56"> | Fuerte a la derecha |
+
+Si la línea no aparece o cubre los tres sensores, el dron sigue sin girar.
+
+<a name="como-volarlo"></a>
+
+## <img src=".github/readme/icono-despegue.svg" alt="" width="30" align="top"> Cómo volarlo
+
+Necesitas Python 3 y un DJI Tello con batería. Conecta la computadora a la red wifi del dron.
+
+```bash
+git clone https://github.com/ErickinSegura/seguidor-de-linea.git
+cd seguidor-de-linea
+pip install djitellopy opencv-python numpy
+```
+
+1. **Calibra el color:** corre `python colorpicker.py` y mueve los controles hasta que solo se vea la línea. La terminal muestra los seis valores; cópialos y cierra con `Ctrl + C`.
+2. **Pégalos** en `hsvVals`, al inicio de `seguidor.py`.
+3. **Despega:** coloca el dron sobre la línea y corre `python seguidor.py`.
+
+> [!WARNING]
+> El programa no aterriza solo. Para terminar, deténlo con `Ctrl + C` y corre `python Muerte.py`, que hace aterrizar el dron.
+
+Ayuda tener buena luz y un piso que no refleje. Para ajustar el vuelo, cambia `fSpeed` (velocidad), `sensibilidad` (movimiento lateral) y `weights` (fuerza de los giros).
+
+## <img src=".github/readme/icono-equipo.svg" alt="" width="30" align="top"> Equipo
+
+[Erick Segura Sánchez](https://github.com/ErickinSegura), [Abdiel Vicencio Antonio](https://github.com/Pezcadoo31) y [Andrés Daniel Barker Narváez](https://github.com/ADBarNar).
+
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/readme/pie-oscuro.svg">
+  <img src=".github/readme/pie-claro.svg" alt="" width="100%">
+</picture>
+</p>
