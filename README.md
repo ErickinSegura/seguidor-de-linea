@@ -16,6 +16,8 @@ Programa en Python con el que un dron DJI Tello sigue una pista por su cuenta, u
 
 [Cómo funciona](#como-funciona) · [Cómo volarlo](#como-volarlo)
 
+![Un DJI Tello en vuelo junto a la línea amarilla de la pista](.github/readme/pista.jpg)
+
 ## <img src=".github/readme/icono-dron.svg" alt="" width="30" align="top"> Qué es
 
 Lo programamos para la categoría de seguidor de línea con drones del **Mechatronics Grand Prix**. El dron despega, baja cerca del piso y recorre la pista sin que nadie lo controle.
@@ -24,6 +26,10 @@ Lo programamos para la categoría de seguidor de línea con drones del **Mechatr
 |---|---|
 | Febrero-junio 2023 | 🥈 2.º lugar |
 | Agosto-diciembre 2023 | 🥉 3.er lugar |
+
+| Los resultados en el pizarrón | Con las medallas | En el podio |
+|:---:|:---:|:---:|
+| <img src=".github/readme/pizarron.jpg" alt="El equipo junto al pizarrón de la pista de drones autónomos, donde Drone4All de San Luis Potosí aparece en segundo lugar"> | <img src=".github/readme/equipo.jpg" alt="El equipo del campus San Luis Potosí con sus medallas"> | <img src=".github/readme/podio.jpg" alt="El equipo con playeras de Borregos y sus medallas"> |
 
 <a name="como-funciona"></a>
 
