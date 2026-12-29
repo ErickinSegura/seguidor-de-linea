@@ -74,6 +74,10 @@ Ayuda tener buena luz y un piso que no refleje. Para ajustar el vuelo, cambia `f
 
 [Erick Segura Sánchez](https://github.com/ErickinSegura), [Abdiel Vicencio Antonio](https://github.com/Pezcadoo31), [Andrés Daniel Barker Narváez](https://github.com/ADBarNar) y [Sergio Aarón Hernández Orta](https://github.com/DarkFireM9).
 
+![El equipo de drones con la mascota de los Borregos, bajo la Campana de la Victoria](.github/readme/campana.jpg)
+
+*Todo el equipo de drones, no solo el de seguidor de línea, en la Campana de la Victoria del campus San Luis Potosí.*
+
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".github/readme/pie-oscuro.svg">
